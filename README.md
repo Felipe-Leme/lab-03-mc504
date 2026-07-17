@@ -1,4 +1,4 @@
-# Simulador de Ligação Química: Molécula de Água [H_2O]
+# Simulador de Ligação Química: Molécula de Água [H2O]
 
 Este projeto é uma implementação em **C** que resolve o clássico problema de concorrência e sincronização da molécula de água, originalmente proposto no livro **The Little Book of Semaphores** por Allen B. Downey.
 
